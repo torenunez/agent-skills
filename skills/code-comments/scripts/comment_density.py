@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Report comment density for Python files: overall, per function, and long uncommented stretches.
 
-Stdlib only, Python 3.9+. Usage: comment_density.py [--target 5] [--gap 8] FILE...
+Stdlib only, Python 3.9+. Usage: comment_density.py [--target 10] [--gap 15] FILE...
 Imports and docstrings don't count as code; "#" inside strings isn't a comment.
 """
 
@@ -74,7 +74,7 @@ def not_code(tree: ast.AST) -> set[int]:
     return lines
 
 
-def analyze(source: str, gap: int = 8) -> Report:
+def analyze(source: str, gap: int = 15) -> Report:
     """Count code lines and comments, per file and per function, and find uncommented stretches.
 
     :param source: Python source text
@@ -137,8 +137,9 @@ def main(argv: list[str] | None = None) -> int:
     """
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("files", nargs="+", type=Path)
-    p.add_argument("--target", type=float, default=5, help="aim for 1 comment per this many code lines")
-    p.add_argument("--gap", type=int, default=8, help="flag this many code lines in a row without a comment")
+    # defaults: the guideline is ~1 comment per 5-10 lines, so flag only past its sparse end
+    p.add_argument("--target", type=float, default=10, help="flag code sparser than 1 comment per this many lines")
+    p.add_argument("--gap", type=int, default=15, help="flag this many code lines in a row without a comment")
     args = p.parse_args(argv)
     ok = True
     for path in args.files:  # one report per file

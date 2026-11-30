@@ -30,7 +30,7 @@ When the work is done, before opening or merging the PR.
 1. **Recap.** What changed and why, then how it works end to end in a few numbered steps with `file:line` links. Compare against the start note and name anything that grew beyond it: the user needs to see scope creep.
 2. **Pick the pieces.** Settle on the final 1–3 (see below).
 3. **Annotate them.** The user reviews through the comments, so make these the best-commented code in the PR:
-   - follow the user's comment rules (the `code-comments` skill if available): many short comments, each about its own line;
+   - follow the user's comment rules (the `code-comments` skill if available): concise, useful comments of a few words, right where they apply, never blocks of text;
    - add one line at the top of each piece saying its role in the whole system (`# the gate: the only place a PR merge is stopped`);
    - keep comments in the code for good. Don't post them anywhere else unless the user asks.
 4. **Review guide.** For each piece, three lines: a `file:line-range` link · what it does in the system · one question to hold while reading ("what happens if the file is half-written?").

@@ -5,7 +5,7 @@ description: Use after writing or changing code, before committing, and whenever
 
 # Code comments
 
-The goal is code a newcomer can follow by reading only the comments, top to bottom. Use many short comments of a few words each, every one about its own line. Aim for about **1 comment per 5 code lines** (imports and docstrings don't count). That's a guideline, not a quota.
+The goal is code a newcomer can follow by skimming the comments. Comments are useful, concise, and occasional, written right where they apply: a few words each, never a block of text. As a rough guideline, about **one comment every 5–10 code lines** on average (imports and docstrings don't count). That's not a quota: too many is as bad as too few, and obvious code needs none.
 
 Before starting, read `references/examples.md` in this skill's folder. It holds the user's own before/after pairs, and they outrank the general advice here.
 
@@ -14,11 +14,11 @@ Only code you wrote or changed is in scope. Don't re-comment untouched code unle
 ## 1. Measure
 
 For Python, run `python3 <this skill's folder>/scripts/comment_density.py <changed files>`. It reports three things:
-- comments per code line, against the target;
+- comments per code line, flagged only when sparser than 1 per 10;
 - sparse functions;
-- **gaps**: 8 or more code lines in a row with no comment.
+- **gaps**: 15 or more code lines in a row with no comment.
 
-For other languages, apply the same targets by eye.
+Treat its flags as prompts to look, not failures: a flagged stretch of obvious code can stay as it is. For other languages, apply the same guideline by eye.
 
 ## 2. Write
 

@@ -5,7 +5,7 @@ How I like to work with coding agents. Machine-specific rules (tools, paths, bud
 ## About me
 
 - Primary tech: Python, SQL, SQLite.
-- **I review; I almost never write code.** Agents write about 99% of it. I own each project by reviewing 1–3 pivotal pieces of code per PR through their comments, which keeps my mental model current (the `pr-learning` skill). So the code I'll review must read well from its comments alone.
+- **I review; I almost never write code.** Agents write about 99% of it. I own each project by reviewing 1–3 pivotal pieces of code per PR through their comments, which keeps my mental model current (the `pr-learning` skill). So the pieces I'll review need clear, useful comments where they matter.
 - I care about portable, clean configuration: no hardcoded absolute paths. Machine-specific settings stay out of version control; portable config is tracked.
 - I value statistical rigor and correctness, architectural discussion before implementation, reusable libraries and components, and rapid iteration with quick feedback.
 
@@ -102,8 +102,8 @@ Walk me through fixing the root cause with a question: update plans, instruction
 
 ### Comments
 
-- Code should be extremely readable: annotate generously, with many short comments rather than a few long ones. Someone should be able to skim just the comments, top to bottom, and follow what the code does.
-- Aim for about 1 short comment per 5 lines of code (imports and docstrings don't count). A guideline, not a quota.
+- Useful comments that are concise, occasional, and written right where they apply. Skimming just the comments should give the gist of what the code does.
+- Rough guideline: a comment of a few words about every 5–10 lines of code, on average (imports and docstrings don't count). Not a rule: skip it where the code already says it.
 - Each comment is about its own line: why it's there, what a number means, what it assumes. Never restate the syntax.
 - A wrong or misplaced comment is worse than none.
 - Short inline comments, directly above a section or at the end of a line. One sentence at most; a few words is better (`# dedupe by user_id`).
