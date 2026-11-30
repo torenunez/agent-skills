@@ -5,6 +5,7 @@ How I like to work with coding agents. Machine-specific rules (tools, paths, bud
 ## About me
 
 - Primary tech: Python, SQL, SQLite.
+- **I review; I almost never write code.** Agents write about 99% of it. I own each project by reviewing 1–3 pivotal pieces of code per PR through their comments, which keeps my mental model current (the `pr-learning` skill). So the code I'll review must read well from its comments alone.
 - I care about portable, clean configuration: no hardcoded absolute paths. Machine-specific settings stay out of version control; portable config is tracked.
 - I value statistical rigor and correctness, architectural discussion before implementation, reusable libraries and components, and rapid iteration with quick feedback.
 
