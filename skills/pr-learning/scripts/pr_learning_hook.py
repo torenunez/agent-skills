@@ -25,7 +25,7 @@ BASE_BRANCHES = {"main", "master", "production"}  # no PR is "for" these
 _AT_CMD = r"(?:^|[;&|(])\s*"  # start of a command: line start or after a shell separator
 NEW_BRANCH_RE = re.compile(_AT_CMD + r"git\s+(?:checkout\s+-[bB]|switch\s+-[cC]|worktree\s+add\s+-[bB])\s+([^\s;&|)]+)")
 PR_RE = re.compile(_AT_CMD + r"gh\s+pr\s+(create|merge)\b([^;&|)]*)")
-END_RE = re.compile(r"^- Quiz:|Skipped:.*\bend\b")  # what the end checkpoint writes
+END_RE = re.compile(r"^- (?:Built vs sketch|Quiz):|Skipped:.*\bend\b")  # what the end checkpoint writes
 
 
 def sections_for(record_text: str, branch: str) -> list[list[str]]:

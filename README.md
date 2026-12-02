@@ -12,7 +12,8 @@ Design and reasoning: [docs/design.md](docs/design.md).
 
 | Skill | Use it when |
 |---|---|
-| [pr-learning](skills/pr-learning/SKILL.md) | Starting and finishing a PR: learn the concepts behind the change, review the 1–3 pivotal pieces of code through their comments, then get quizzed |
+| [design-sketch](skills/design-sketch/SKILL.md) | Before code for new behavior or a multi-file change: a short plain-words outline of what will be built and how, to OK first |
+| [pr-learning](skills/pr-learning/SKILL.md) | Starting and finishing a PR: a design sketch and the concepts behind the change, then what was built vs. the sketch and the 1–3 pivotal pieces of code to review through their comments |
 | [docs-drift](skills/docs-drift/SKILL.md) | Before or after a PR that changes behavior: find and fix docs that no longer match the code |
 | [code-comments](skills/code-comments/SKILL.md) | After writing code: check comment density (roughly one short comment every 5–10 lines), attack each comment for truth and relevance, and turn feedback into examples |
 | [process-agent-feedback](skills/process-agent-feedback/SKILL.md) | Weighing review feedback from other agents or people |

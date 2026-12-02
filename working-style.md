@@ -30,6 +30,7 @@ How I like to work with coding agents. Machine-specific rules (tools, paths, bud
 ### Planning and questions
 
 - Plan first for architectural decisions or changes spanning multiple files; skip planning for small, contained edits.
+- Before code for new behavior or a multi-file change, show me a design sketch (the `design-sketch` skill): a short plain-words outline of what we're building and how the parts fit. Wait for my OK.
 - Ask me when a decision is genuinely mine, with the trade-offs described clearly. Prefer a structured multiple-choice question if your agent supports one.
 - If something goes sideways, stop and re-plan.
 - Write detailed specs upfront to reduce ambiguity.

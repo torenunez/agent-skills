@@ -21,7 +21,7 @@ class MatchTest(unittest.TestCase):
         self.assertEqual(hook.PR_RE.search("cd x && gh pr create --fill").group(1), "create")
         self.assertIsNone(hook.PR_RE.search("echo gh pr create"))  # only as a command
         self.assertEqual(hook.NEW_BRANCH_RE.search("git checkout -b v4.6-foo").group(1), "v4.6-foo")
-        record = "## app v1 [b1] (2026-01-01)\nStart note: x\n## app v2 [b2] (2026-01-02)\n- Quiz: why: right\n"
+        record = "## app v1 [b1] (2026-01-01)\nStart note: x\n## app v2 [b2] (2026-01-02)\n- Built vs sketch: matches\n"
         self.assertFalse(hook.has_end_entry(record, "b1"))  # start only
         self.assertTrue(hook.has_end_entry(record, "b2"))
         self.assertTrue(hook.has_end_entry(record + "## app v1 [b1] (2026-01-03)\n- Skipped: end\n", "b1"))
